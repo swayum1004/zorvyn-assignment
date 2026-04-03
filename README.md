@@ -88,8 +88,8 @@ finance-dashboard/
 │   ├── services/
 │   ├── schemas/
 │   └── utils/
-│
-├── ui.py / ui_enhanced.py
+│   └── ui.py
+|
 ├── requirements.txt
 ├── .env
 └── README.md
@@ -144,7 +144,7 @@ uvicorn app.main:app --reload
 ### 6. Run UI
 
 ```bash
-streamlit run ui_enhanced.py
+streamlit run ui.py
 ```
 
 ---
